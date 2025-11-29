@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete DevOps learning roadmap - From fundamentals to advanced topics in a structured path.">
+    <title>DevOps Roadmap - DevOps Mastery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/roadmap.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">D</div>
+                <span>DevOps Mastery</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="roadmap.html" class="nav-link active">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="assignments.html" class="nav-link">Assignments</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="resources.html" class="nav-link">Resources</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-secondary btn-sm">Contact</a>
+                <a href="pricing.html" class="btn btn-primary btn-sm">Get Started</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span>&#9776;</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="page-header-content">
+                <span class="section-tag">Learning Path</span>
+                <h1 class="page-title">DevOps <span class="highlight">Roadmap</span></h1>
+                <p class="page-subtitle">
+                    Your complete guide to becoming a DevOps engineer. Follow this structured path from fundamentals to advanced topics.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Overview -->
+    <section class="section">
+        <div class="container">
+            <div class="progress-overview">
+                <div class="progress-container">
+                    <div class="progress-header">
+                        <span class="progress-title">Your Overall Progress</span>
+                        <span class="progress-percentage" id="overallProgress">0% Complete</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+                    </div>
+                    <div class="progress-stats">
+                        <div class="stat-box">
+                            <span class="stat-number" id="completedModules">0</span>
+                            <span class="stat-label">Completed</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number" id="currentModule">1</span>
+                            <span class="stat-label">In Progress</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number" id="remainingModules">20</span>
+                            <span class="stat-label">Remaining</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">~6</span>
+                            <span class="stat-label">Months (Est.)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Roadmap -->
+    <section class="section roadmap-section">
+        <div class="container">
+            <!-- Phase 1: Fundamentals -->
+            <div class="roadmap-phase" data-phase="1">
+                <div class="phase-header">
+                    <div class="phase-number">01</div>
+                    <div class="phase-info">
+                        <h2 class="phase-title">Fundamentals</h2>
+                        <p class="phase-description">Build a strong foundation with essential skills every DevOps engineer needs.</p>
+                    </div>
+                    <div class="phase-progress">
+                        <span class="phase-status">4 modules</span>
+                    </div>
+                </div>
+                <div class="phase-modules">
+                    <div class="module-card" data-module="1">
+                        <div class="module-status">
+                            <span class="status-icon completed">&#10003;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Linux Fundamentals</h3>
+                            <p class="module-description">Master the command line, file system, permissions, and system administration basics.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Command Line</span>
+                                <span class="topic-tag">File System</span>
+                                <span class="topic-tag">Permissions</span>
+                                <span class="topic-tag">Package Management</span>
+                                <span class="topic-tag">Process Management</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 12 Lessons</span>
+                                <span class="meta-item">&#128221; 8 Assignments</span>
+                                <span class="meta-item">&#9201; ~10 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <a href="lesson.html" class="btn btn-sm btn-primary">Start Learning</a>
+                        </div>
+                    </div>
+
+                    <div class="module-card" data-module="2">
+                        <div class="module-status">
+                            <span class="status-icon completed">&#10003;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Networking Basics</h3>
+                            <p class="module-description">Understand TCP/IP, DNS, HTTP, firewalls, and essential networking concepts.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">TCP/IP</span>
+                                <span class="topic-tag">DNS</span>
+                                <span class="topic-tag">HTTP/HTTPS</span>
+                                <span class="topic-tag">Firewalls</span>
+                                <span class="topic-tag">Load Balancing</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 10 Lessons</span>
+                                <span class="meta-item">&#128221; 6 Assignments</span>
+                                <span class="meta-item">&#9201; ~8 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <button class="btn btn-sm btn-outline module-toggle">View Details</button>
+                        </div>
+                    </div>
+
+                    <div class="module-card" data-module="3">
+                        <div class="module-status">
+                            <span class="status-icon current">&#9654;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Shell Scripting</h3>
+                            <p class="module-description">Automate tasks with Bash scripting, variables, loops, and functions.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Bash</span>
+                                <span class="topic-tag">Variables</span>
+                                <span class="topic-tag">Loops</span>
+                                <span class="topic-tag">Functions</span>
+                                <span class="topic-tag">Automation</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 15 Lessons</span>
+                                <span class="meta-item">&#128221; 10 Assignments</span>
+                                <span class="meta-item">&#9201; ~12 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <button class="btn btn-sm btn-primary module-toggle">Continue</button>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="4">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Version Control with Git</h3>
+                            <p class="module-description">Master Git commands, branching, merging, and collaborative workflows.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Git Basics</span>
+                                <span class="topic-tag">Branching</span>
+                                <span class="topic-tag">Merging</span>
+                                <span class="topic-tag">GitHub</span>
+                                <span class="topic-tag">Git Flow</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 10 Lessons</span>
+                                <span class="meta-item">&#128221; 8 Assignments</span>
+                                <span class="meta-item">&#9201; ~8 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase 2: Containerization -->
+            <div class="roadmap-phase" data-phase="2">
+                <div class="phase-header">
+                    <div class="phase-number">02</div>
+                    <div class="phase-info">
+                        <h2 class="phase-title">Containerization</h2>
+                        <p class="phase-description">Learn modern container technologies for consistent deployments.</p>
+                    </div>
+                    <div class="phase-progress">
+                        <span class="phase-status">3 modules</span>
+                    </div>
+                </div>
+                <div class="phase-modules">
+                    <div class="module-card locked" data-module="5">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Docker Fundamentals</h3>
+                            <p class="module-description">Understand containers, images, Dockerfiles, and container lifecycle.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Containers</span>
+                                <span class="topic-tag">Images</span>
+                                <span class="topic-tag">Dockerfile</span>
+                                <span class="topic-tag">Volumes</span>
+                                <span class="topic-tag">Networks</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 14 Lessons</span>
+                                <span class="meta-item">&#128221; 10 Assignments</span>
+                                <span class="meta-item">&#9201; ~12 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete Phase 1 first</span>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="6">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Docker Compose</h3>
+                            <p class="module-description">Orchestrate multi-container applications with Docker Compose.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Compose Files</span>
+                                <span class="topic-tag">Services</span>
+                                <span class="topic-tag">Networks</span>
+                                <span class="topic-tag">Volumes</span>
+                                <span class="topic-tag">Environment</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 8 Lessons</span>
+                                <span class="meta-item">&#128221; 6 Assignments</span>
+                                <span class="meta-item">&#9201; ~6 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="7">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Container Registries</h3>
+                            <p class="module-description">Work with Docker Hub, private registries, and image management.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Docker Hub</span>
+                                <span class="topic-tag">ECR</span>
+                                <span class="topic-tag">ACR</span>
+                                <span class="topic-tag">Image Tagging</span>
+                                <span class="topic-tag">Security</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 6 Lessons</span>
+                                <span class="meta-item">&#128221; 4 Assignments</span>
+                                <span class="meta-item">&#9201; ~4 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase 3: CI/CD -->
+            <div class="roadmap-phase" data-phase="3">
+                <div class="phase-header">
+                    <div class="phase-number">03</div>
+                    <div class="phase-info">
+                        <h2 class="phase-title">CI/CD Pipelines</h2>
+                        <p class="phase-description">Automate testing, building, and deployment with continuous integration.</p>
+                    </div>
+                    <div class="phase-progress">
+                        <span class="phase-status">4 modules</span>
+                    </div>
+                </div>
+                <div class="phase-modules">
+                    <div class="module-card locked" data-module="8">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">CI/CD Concepts</h3>
+                            <p class="module-description">Understand continuous integration, delivery, and deployment principles.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">CI Principles</span>
+                                <span class="topic-tag">CD Patterns</span>
+                                <span class="topic-tag">Pipeline Design</span>
+                                <span class="topic-tag">Testing Strategies</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 8 Lessons</span>
+                                <span class="meta-item">&#128221; 4 Assignments</span>
+                                <span class="meta-item">&#9201; ~6 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete Phase 2 first</span>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="9">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Jenkins</h3>
+                            <p class="module-description">Build and manage CI/CD pipelines with Jenkins automation server.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Jenkinsfile</span>
+                                <span class="topic-tag">Pipelines</span>
+                                <span class="topic-tag">Plugins</span>
+                                <span class="topic-tag">Agents</span>
+                                <span class="topic-tag">Shared Libraries</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 12 Lessons</span>
+                                <span class="meta-item">&#128221; 8 Assignments</span>
+                                <span class="meta-item">&#9201; ~10 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="10">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">GitHub Actions</h3>
+                            <p class="module-description">Create automated workflows with GitHub's native CI/CD platform.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Workflows</span>
+                                <span class="topic-tag">Actions</span>
+                                <span class="topic-tag">Secrets</span>
+                                <span class="topic-tag">Matrix Builds</span>
+                                <span class="topic-tag">Artifacts</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 10 Lessons</span>
+                                <span class="meta-item">&#128221; 6 Assignments</span>
+                                <span class="meta-item">&#9201; ~8 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="11">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">GitLab CI</h3>
+                            <p class="module-description">Implement CI/CD pipelines with GitLab's integrated DevOps platform.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">.gitlab-ci.yml</span>
+                                <span class="topic-tag">Runners</span>
+                                <span class="topic-tag">Stages</span>
+                                <span class="topic-tag">Environments</span>
+                                <span class="topic-tag">Auto DevOps</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 10 Lessons</span>
+                                <span class="meta-item">&#128221; 6 Assignments</span>
+                                <span class="meta-item">&#9201; ~8 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase 4: Infrastructure as Code -->
+            <div class="roadmap-phase" data-phase="4">
+                <div class="phase-header">
+                    <div class="phase-number">04</div>
+                    <div class="phase-info">
+                        <h2 class="phase-title">Infrastructure as Code</h2>
+                        <p class="phase-description">Manage infrastructure programmatically with modern IaC tools.</p>
+                    </div>
+                    <div class="phase-progress">
+                        <span class="phase-status">3 modules</span>
+                    </div>
+                </div>
+                <div class="phase-modules">
+                    <div class="module-card locked" data-module="12">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Terraform</h3>
+                            <p class="module-description">Provision cloud infrastructure with HashiCorp Terraform.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">HCL</span>
+                                <span class="topic-tag">Providers</span>
+                                <span class="topic-tag">State</span>
+                                <span class="topic-tag">Modules</span>
+                                <span class="topic-tag">Workspaces</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 16 Lessons</span>
+                                <span class="meta-item">&#128221; 10 Assignments</span>
+                                <span class="meta-item">&#9201; ~14 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete Phase 3 first</span>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="13">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Ansible</h3>
+                            <p class="module-description">Automate configuration management and application deployment.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Playbooks</span>
+                                <span class="topic-tag">Inventory</span>
+                                <span class="topic-tag">Roles</span>
+                                <span class="topic-tag">Variables</span>
+                                <span class="topic-tag">Galaxy</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 14 Lessons</span>
+                                <span class="meta-item">&#128221; 8 Assignments</span>
+                                <span class="meta-item">&#9201; ~12 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="14">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Pulumi</h3>
+                            <p class="module-description">Define infrastructure using familiar programming languages.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">TypeScript</span>
+                                <span class="topic-tag">Python</span>
+                                <span class="topic-tag">Stacks</span>
+                                <span class="topic-tag">Components</span>
+                                <span class="topic-tag">State</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 10 Lessons</span>
+                                <span class="meta-item">&#128221; 6 Assignments</span>
+                                <span class="meta-item">&#9201; ~8 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase 5: Kubernetes -->
+            <div class="roadmap-phase" data-phase="5">
+                <div class="phase-header">
+                    <div class="phase-number">05</div>
+                    <div class="phase-info">
+                        <h2 class="phase-title">Container Orchestration</h2>
+                        <p class="phase-description">Master Kubernetes for scalable container orchestration.</p>
+                    </div>
+                    <div class="phase-progress">
+                        <span class="phase-status">4 modules</span>
+                    </div>
+                </div>
+                <div class="phase-modules">
+                    <div class="module-card locked" data-module="15">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Kubernetes Fundamentals</h3>
+                            <p class="module-description">Understand K8s architecture, pods, services, and deployments.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Architecture</span>
+                                <span class="topic-tag">Pods</span>
+                                <span class="topic-tag">Services</span>
+                                <span class="topic-tag">Deployments</span>
+                                <span class="topic-tag">ConfigMaps</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 18 Lessons</span>
+                                <span class="meta-item">&#128221; 12 Assignments</span>
+                                <span class="meta-item">&#9201; ~16 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete Phase 4 first</span>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="16">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Helm Charts</h3>
+                            <p class="module-description">Package and deploy applications with Helm package manager.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Charts</span>
+                                <span class="topic-tag">Templates</span>
+                                <span class="topic-tag">Values</span>
+                                <span class="topic-tag">Repositories</span>
+                                <span class="topic-tag">Releases</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 10 Lessons</span>
+                                <span class="meta-item">&#128221; 6 Assignments</span>
+                                <span class="meta-item">&#9201; ~8 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="17">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Advanced Kubernetes</h3>
+                            <p class="module-description">Master RBAC, networking, storage, and cluster administration.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">RBAC</span>
+                                <span class="topic-tag">Network Policies</span>
+                                <span class="topic-tag">Storage</span>
+                                <span class="topic-tag">StatefulSets</span>
+                                <span class="topic-tag">CRDs</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 14 Lessons</span>
+                                <span class="meta-item">&#128221; 8 Assignments</span>
+                                <span class="meta-item">&#9201; ~12 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="18">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Service Mesh</h3>
+                            <p class="module-description">Implement Istio and service mesh for microservices communication.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Istio</span>
+                                <span class="topic-tag">Traffic Management</span>
+                                <span class="topic-tag">Security</span>
+                                <span class="topic-tag">Observability</span>
+                                <span class="topic-tag">Linkerd</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 12 Lessons</span>
+                                <span class="meta-item">&#128221; 6 Assignments</span>
+                                <span class="meta-item">&#9201; ~10 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase 6: Monitoring & Observability -->
+            <div class="roadmap-phase" data-phase="6">
+                <div class="phase-header">
+                    <div class="phase-number">06</div>
+                    <div class="phase-info">
+                        <h2 class="phase-title">Monitoring & Observability</h2>
+                        <p class="phase-description">Implement comprehensive monitoring, logging, and observability solutions.</p>
+                    </div>
+                    <div class="phase-progress">
+                        <span class="phase-status">2 modules</span>
+                    </div>
+                </div>
+                <div class="phase-modules">
+                    <div class="module-card locked" data-module="19">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Prometheus & Grafana</h3>
+                            <p class="module-description">Set up metrics collection, alerting, and visualization dashboards.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">Prometheus</span>
+                                <span class="topic-tag">PromQL</span>
+                                <span class="topic-tag">Grafana</span>
+                                <span class="topic-tag">Alertmanager</span>
+                                <span class="topic-tag">Dashboards</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 12 Lessons</span>
+                                <span class="meta-item">&#128221; 8 Assignments</span>
+                                <span class="meta-item">&#9201; ~10 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete Phase 5 first</span>
+                        </div>
+                    </div>
+
+                    <div class="module-card locked" data-module="20">
+                        <div class="module-status">
+                            <span class="status-icon">&#128274;</span>
+                        </div>
+                        <div class="module-content">
+                            <h3 class="module-title">Logging & Tracing</h3>
+                            <p class="module-description">Implement centralized logging and distributed tracing solutions.</p>
+                            <div class="module-topics">
+                                <span class="topic-tag">ELK Stack</span>
+                                <span class="topic-tag">Loki</span>
+                                <span class="topic-tag">Jaeger</span>
+                                <span class="topic-tag">OpenTelemetry</span>
+                                <span class="topic-tag">Fluentd</span>
+                            </div>
+                            <div class="module-meta">
+                                <span class="meta-item">&#128214; 10 Lessons</span>
+                                <span class="meta-item">&#128221; 6 Assignments</span>
+                                <span class="meta-item">&#9201; ~8 hours</span>
+                            </div>
+                        </div>
+                        <div class="module-actions">
+                            <span class="lock-message">Complete previous module</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="text-center" style="max-width: 700px; margin: 0 auto;">
+                <h2 class="section-title">Start Your Journey Today</h2>
+                <p class="section-subtitle mb-3">
+                    Get full access to the complete roadmap, all modules, projects, and assignments.
+                </p>
+                <div class="hero-actions">
+                    <a href="pricing.html" class="btn btn-primary btn-lg">Get Premium Access</a>
+                    <a href="pricing.html" class="btn btn-secondary btn-lg">Start Free Trial</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon" style="width: 32px; height: 32px; font-size: 1rem;">D</div>
+                        <span>DevOps Mastery</span>
+                    </div>
+                    <p class="footer-description">
+                        Your complete guide to becoming a DevOps engineer. Self-paced learning with hands-on projects and expert guidance.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Twitter">&#120143;</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-link" aria-label="GitHub">&#128187;</a>
+                        <a href="#" class="social-link" aria-label="YouTube">&#9654;</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="roadmap.html">Roadmap</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="assignments.html">Assignments</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DevOps Mastery. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/roadmap.js"></script>
+</body>
+</html>

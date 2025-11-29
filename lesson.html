@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn Linux file system navigation - Essential commands every DevOps engineer needs to master.">
+    <title>Linux File System Navigation - DevOps Mastery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/roadmap.css">
+    <link rel="stylesheet" href="css/lesson.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">D</div>
+                <span>DevOps Mastery</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="roadmap.html" class="nav-link active">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="assignments.html" class="nav-link">Assignments</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="resources.html" class="nav-link">Resources</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-secondary btn-sm">Contact</a>
+                <a href="pricing.html" class="btn btn-primary btn-sm">Get Started</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span>&#9776;</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Lesson Layout -->
+    <div class="lesson-layout">
+        <!-- Sidebar -->
+        <aside class="lesson-sidebar">
+            <div class="sidebar-header">
+                <a href="roadmap.html" class="back-link">&larr; Back to Roadmap</a>
+                <h3>Module 1: Linux Fundamentals</h3>
+                <div class="module-progress-mini">
+                    <div class="progress-bar-mini">
+                        <div class="progress-fill-mini" style="width: 25%;"></div>
+                    </div>
+                    <span>3/12 lessons</span>
+                </div>
+            </div>
+            <nav class="lesson-nav">
+                <div class="lesson-nav-section">
+                    <h4>Getting Started</h4>
+                    <ul>
+                        <li class="completed"><a href="#">1.1 Introduction to Linux</a></li>
+                        <li class="completed"><a href="#">1.2 Linux Distributions</a></li>
+                        <li class="completed"><a href="#">1.3 Setting Up Your Environment</a></li>
+                    </ul>
+                </div>
+                <div class="lesson-nav-section">
+                    <h4>File System</h4>
+                    <ul>
+                        <li class="active"><a href="#">1.4 File System Navigation</a></li>
+                        <li><a href="#">1.5 Working with Files</a></li>
+                        <li><a href="#">1.6 File Permissions</a></li>
+                        <li><a href="#">1.7 File Ownership</a></li>
+                    </ul>
+                </div>
+                <div class="lesson-nav-section">
+                    <h4>System Administration</h4>
+                    <ul>
+                        <li class="locked"><a href="#">1.8 Package Management</a></li>
+                        <li class="locked"><a href="#">1.9 Process Management</a></li>
+                        <li class="locked"><a href="#">1.10 Service Management</a></li>
+                        <li class="locked"><a href="#">1.11 User Management</a></li>
+                        <li class="locked"><a href="#">1.12 Module Assessment</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="lesson-content">
+            <article class="lesson-article">
+                <!-- Lesson Header -->
+                <header class="lesson-header">
+                    <div class="breadcrumb">
+                        <a href="roadmap.html">Roadmap</a>
+                        <span>/</span>
+                        <a href="#">Linux Fundamentals</a>
+                        <span>/</span>
+                        <span>File System Navigation</span>
+                    </div>
+                    <h1>Linux File System Navigation</h1>
+                    <div class="lesson-meta">
+                        <span class="meta-item"><span class="meta-icon">&#128214;</span> Lesson 4 of 12</span>
+                        <span class="meta-item"><span class="meta-icon">&#9201;</span> 15 min read</span>
+                        <span class="meta-item"><span class="meta-icon">&#127942;</span> Beginner</span>
+                    </div>
+                </header>
+
+                <!-- Learning Objectives -->
+                <section class="learning-objectives">
+                    <h2>&#127919; Learning Objectives</h2>
+                    <p>By the end of this lesson, you will be able to:</p>
+                    <ul>
+                        <li>Understand the Linux directory structure</li>
+                        <li>Navigate through directories using command line</li>
+                        <li>List files and directories with various options</li>
+                        <li>Use absolute and relative paths effectively</li>
+                    </ul>
+                </section>
+
+                <!-- Main Content -->
+                <section class="lesson-section">
+                    <h2>Understanding the Linux Directory Structure</h2>
+                    <p>
+                        Unlike Windows which uses drive letters (C:, D:), Linux uses a single hierarchical
+                        directory structure. Everything starts from the <strong>root directory</strong>,
+                        represented by a single forward slash <code>/</code>.
+                    </p>
+
+                    <div class="info-box">
+                        <div class="info-icon">&#128161;</div>
+                        <div class="info-content">
+                            <strong>Fun Fact:</strong> The term "root" in Linux refers to two things -
+                            the root directory (/) and the root user (administrator). Don't confuse them!
+                        </div>
+                    </div>
+
+                    <p>Here are the most important directories you'll encounter:</p>
+
+                    <div class="directory-tree">
+                        <pre>
+/
+├── bin/      # Essential user command binaries
+├── boot/     # Boot loader files
+├── dev/      # Device files
+├── etc/      # System configuration files
+├── home/     # User home directories
+├── lib/      # Essential shared libraries
+├── opt/      # Optional application software
+├── proc/     # Process information (virtual filesystem)
+├── root/     # Root user's home directory
+├── tmp/      # Temporary files
+├── usr/      # User utilities and applications
+└── var/      # Variable data (logs, databases)
+                        </pre>
+                    </div>
+                </section>
+
+                <section class="lesson-section">
+                    <h2>Essential Navigation Commands</h2>
+
+                    <h3>1. pwd - Print Working Directory</h3>
+                    <p>The <code>pwd</code> command shows your current location in the file system.</p>
+
+                    <div class="code-block">
+                        <div class="code-header">
+                            <span class="code-lang">bash</span>
+                            <button class="copy-btn" onclick="copyCode(this)">&#128203; Copy</button>
+                        </div>
+                        <pre><code>$ pwd
+/home/devops-user</code></pre>
+                    </div>
+
+                    <h3>2. ls - List Directory Contents</h3>
+                    <p>The <code>ls</code> command lists files and directories. It's one of the most frequently used commands.</p>
+
+                    <div class="code-block">
+                        <div class="code-header">
+                            <span class="code-lang">bash</span>
+                            <button class="copy-btn" onclick="copyCode(this)">&#128203; Copy</button>
+                        </div>
+                        <pre><code># Basic listing
+$ ls
+Documents  Downloads  Pictures  scripts
+
+# Long format with details
+$ ls -l
+total 16
+drwxr-xr-x 2 user user 4096 Nov 15 10:30 Documents
+drwxr-xr-x 2 user user 4096 Nov 15 09:15 Downloads
+drwxr-xr-x 2 user user 4096 Nov 14 14:22 Pictures
+drwxr-xr-x 2 user user 4096 Nov 15 11:00 scripts
+
+# Show hidden files (starting with .)
+$ ls -a
+.  ..  .bashrc  .profile  Documents  Downloads
+
+# Combine options: long format + hidden + human-readable sizes
+$ ls -lah
+total 32K
+drwxr-xr-x 6 user user 4.0K Nov 15 10:30 .
+drwxr-xr-x 3 root root 4.0K Nov 10 08:00 ..
+-rw-r--r-- 1 user user  220 Nov 10 08:00 .bashrc
+drwxr-xr-x 2 user user 4.0K Nov 15 10:30 Documents</code></pre>
+                    </div>
+
+                    <div class="command-reference">
+                        <h4>Common ls Options:</h4>
+                        <table>
+                            <tr>
+                                <th>Option</th>
+                                <th>Description</th>
+                            </tr>
+                            <tr>
+                                <td><code>-l</code></td>
+                                <td>Long format (permissions, owner, size, date)</td>
+                            </tr>
+                            <tr>
+                                <td><code>-a</code></td>
+                                <td>Show all files including hidden ones</td>
+                            </tr>
+                            <tr>
+                                <td><code>-h</code></td>
+                                <td>Human-readable file sizes (KB, MB, GB)</td>
+                            </tr>
+                            <tr>
+                                <td><code>-R</code></td>
+                                <td>Recursive listing (include subdirectories)</td>
+                            </tr>
+                            <tr>
+                                <td><code>-t</code></td>
+                                <td>Sort by modification time</td>
+                            </tr>
+                            <tr>
+                                <td><code>-S</code></td>
+                                <td>Sort by file size</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <h3>3. cd - Change Directory</h3>
+                    <p>The <code>cd</code> command changes your current working directory.</p>
+
+                    <div class="code-block">
+                        <div class="code-header">
+                            <span class="code-lang">bash</span>
+                            <button class="copy-btn" onclick="copyCode(this)">&#128203; Copy</button>
+                        </div>
+                        <pre><code># Go to a specific directory
+$ cd /var/log
+
+# Go to home directory (multiple ways)
+$ cd
+$ cd ~
+$ cd $HOME
+
+# Go to previous directory
+$ cd -
+
+# Go up one level
+$ cd ..
+
+# Go up two levels
+$ cd ../..
+
+# Go to a subdirectory
+$ cd Documents/projects</code></pre>
+                    </div>
+                </section>
+
+                <section class="lesson-section">
+                    <h2>Absolute vs Relative Paths</h2>
+                    <p>Understanding the difference between absolute and relative paths is crucial for effective navigation.</p>
+
+                    <div class="comparison-box">
+                        <div class="comparison-item">
+                            <h4>&#128205; Absolute Path</h4>
+                            <p>Starts from the root directory (<code>/</code>)</p>
+                            <p>Always points to the same location regardless of where you are</p>
+                            <div class="code-inline">
+                                <code>/home/user/Documents/project</code>
+                            </div>
+                        </div>
+                        <div class="comparison-item">
+                            <h4>&#128206; Relative Path</h4>
+                            <p>Starts from your current directory</p>
+                            <p>Location depends on where you currently are</p>
+                            <div class="code-inline">
+                                <code>./Documents/project</code> or <code>../user/Documents</code>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="warning-box">
+                        <div class="warning-icon">&#9888;</div>
+                        <div class="warning-content">
+                            <strong>Best Practice:</strong> In scripts and automation, always use absolute paths
+                            to avoid errors. The script might run from different directories!
+                        </div>
+                    </div>
+                </section>
+
+                <section class="lesson-section">
+                    <h2>Practical Examples</h2>
+
+                    <div class="example-box">
+                        <h4>&#128736; Scenario: Setting Up a Project Directory</h4>
+                        <p>Let's practice navigation by creating and navigating a project structure:</p>
+
+                        <div class="code-block">
+                            <div class="code-header">
+                                <span class="code-lang">bash</span>
+                                <button class="copy-btn" onclick="copyCode(this)">&#128203; Copy</button>
+                            </div>
+                            <pre><code># Start from home directory
+$ cd ~
+
+# Check where we are
+$ pwd
+/home/devops-user
+
+# Create project directories
+$ mkdir -p projects/devops-lab/{scripts,configs,logs}
+
+# Navigate into the project
+$ cd projects/devops-lab
+
+# Verify structure
+$ ls -la
+total 20
+drwxr-xr-x 5 user user 4096 Nov 15 12:00 .
+drwxr-xr-x 3 user user 4096 Nov 15 12:00 ..
+drwxr-xr-x 2 user user 4096 Nov 15 12:00 configs
+drwxr-xr-x 2 user user 4096 Nov 15 12:00 logs
+drwxr-xr-x 2 user user 4096 Nov 15 12:00 scripts
+
+# Quick navigation practice
+$ cd scripts
+$ pwd
+/home/devops-user/projects/devops-lab/scripts
+
+$ cd ../configs
+$ pwd
+/home/devops-user/projects/devops-lab/configs
+
+$ cd -
+/home/devops-user/projects/devops-lab/scripts</code></pre>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="lesson-section">
+                    <h2>Pro Tips & Shortcuts</h2>
+
+                    <div class="tips-grid">
+                        <div class="tip-card">
+                            <div class="tip-icon">&#128161;</div>
+                            <h4>Tab Completion</h4>
+                            <p>Press <kbd>Tab</kbd> to auto-complete file/directory names. Double-tap to see all options.</p>
+                        </div>
+                        <div class="tip-card">
+                            <div class="tip-icon">&#8593;</div>
+                            <h4>Command History</h4>
+                            <p>Use <kbd>&#8593;</kbd> and <kbd>&#8595;</kbd> arrows to navigate previous commands.</p>
+                        </div>
+                        <div class="tip-card">
+                            <div class="tip-icon">&#128269;</div>
+                            <h4>Reverse Search</h4>
+                            <p>Press <kbd>Ctrl</kbd>+<kbd>R</kbd> and type to search command history.</p>
+                        </div>
+                        <div class="tip-card">
+                            <div class="tip-icon">&#127968;</div>
+                            <h4>Quick Home</h4>
+                            <p>The tilde <code>~</code> always refers to your home directory.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Quiz Section -->
+                <section class="lesson-section quiz-section">
+                    <h2>&#128300; Quick Quiz</h2>
+                    <p>Test your understanding before moving on:</p>
+
+                    <div class="quiz-container">
+                        <div class="quiz-question" data-question="1">
+                            <p><strong>Q1:</strong> What command shows your current directory location?</p>
+                            <div class="quiz-options">
+                                <label><input type="radio" name="q1" value="a"> <code>cd</code></label>
+                                <label><input type="radio" name="q1" value="b"> <code>pwd</code></label>
+                                <label><input type="radio" name="q1" value="c"> <code>ls</code></label>
+                                <label><input type="radio" name="q1" value="d"> <code>dir</code></label>
+                            </div>
+                            <div class="quiz-feedback"></div>
+                        </div>
+
+                        <div class="quiz-question" data-question="2">
+                            <p><strong>Q2:</strong> Which path is absolute?</p>
+                            <div class="quiz-options">
+                                <label><input type="radio" name="q2" value="a"> <code>../Documents</code></label>
+                                <label><input type="radio" name="q2" value="b"> <code>./scripts/backup.sh</code></label>
+                                <label><input type="radio" name="q2" value="c"> <code>/var/log/syslog</code></label>
+                                <label><input type="radio" name="q2" value="d"> <code>Documents/project</code></label>
+                            </div>
+                            <div class="quiz-feedback"></div>
+                        </div>
+
+                        <div class="quiz-question" data-question="3">
+                            <p><strong>Q3:</strong> What does <code>cd -</code> do?</p>
+                            <div class="quiz-options">
+                                <label><input type="radio" name="q3" value="a"> Goes to root directory</label>
+                                <label><input type="radio" name="q3" value="b"> Goes to home directory</label>
+                                <label><input type="radio" name="q3" value="c"> Goes to previous directory</label>
+                                <label><input type="radio" name="q3" value="d"> Creates a new directory</label>
+                            </div>
+                            <div class="quiz-feedback"></div>
+                        </div>
+
+                        <button class="btn btn-primary check-answers" onclick="checkQuiz()">Check Answers</button>
+                    </div>
+                </section>
+
+                <!-- Summary -->
+                <section class="lesson-section summary-section">
+                    <h2>&#128221; Summary</h2>
+                    <div class="summary-box">
+                        <ul>
+                            <li>Linux uses a hierarchical directory structure starting from <code>/</code></li>
+                            <li><code>pwd</code> shows current location, <code>ls</code> lists contents, <code>cd</code> changes directory</li>
+                            <li>Absolute paths start with <code>/</code>, relative paths start from current location</li>
+                            <li>Use <code>..</code> for parent directory, <code>.</code> for current, <code>~</code> for home</li>
+                            <li>Tab completion and command history save time and prevent typos</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Next Steps -->
+                <section class="lesson-section next-steps">
+                    <h2>&#128640; What's Next?</h2>
+                    <p>Now that you can navigate the file system, let's learn how to work with files:</p>
+                    <div class="next-lesson-card">
+                        <div class="next-lesson-info">
+                            <span class="next-label">Next Lesson</span>
+                            <h3>1.5 Working with Files</h3>
+                            <p>Learn to create, copy, move, and delete files and directories.</p>
+                        </div>
+                        <a href="#" class="btn btn-primary">Continue &rarr;</a>
+                    </div>
+                </section>
+
+                <!-- Lesson Navigation -->
+                <nav class="lesson-pagination">
+                    <a href="#" class="pagination-link prev">
+                        <span class="pagination-direction">&larr; Previous</span>
+                        <span class="pagination-title">1.3 Setting Up Your Environment</span>
+                    </a>
+                    <a href="#" class="pagination-link next">
+                        <span class="pagination-direction">Next &rarr;</span>
+                        <span class="pagination-title">1.5 Working with Files</span>
+                    </a>
+                </nav>
+            </article>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+                <p>&copy; 2024 DevOps Mastery. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Copy code functionality
+        function copyCode(button) {
+            const codeBlock = button.closest('.code-block');
+            const code = codeBlock.querySelector('code').textContent;
+            navigator.clipboard.writeText(code).then(() => {
+                button.innerHTML = '&#10003; Copied!';
+                setTimeout(() => {
+                    button.innerHTML = '&#128203; Copy';
+                }, 2000);
+            });
+        }
+
+        // Quiz functionality
+        const correctAnswers = {
+            q1: 'b',
+            q2: 'c',
+            q3: 'c'
+        };
+
+        function checkQuiz() {
+            let score = 0;
+            const total = Object.keys(correctAnswers).length;
+
+            Object.keys(correctAnswers).forEach(question => {
+                const selected = document.querySelector(`input[name="${question}"]:checked`);
+                const feedback = document.querySelector(`[data-question="${question.slice(1)}"] .quiz-feedback`);
+
+                if (selected) {
+                    if (selected.value === correctAnswers[question]) {
+                        score++;
+                        feedback.innerHTML = '<span class="correct">&#10003; Correct!</span>';
+                        feedback.className = 'quiz-feedback show correct';
+                    } else {
+                        feedback.innerHTML = '<span class="incorrect">&#10007; Incorrect. Try again!</span>';
+                        feedback.className = 'quiz-feedback show incorrect';
+                    }
+                } else {
+                    feedback.innerHTML = '<span class="incorrect">Please select an answer</span>';
+                    feedback.className = 'quiz-feedback show incorrect';
+                }
+            });
+
+            // Show overall result
+            if (score === total) {
+                showNotification(`Perfect! You got all ${total} questions correct! `, 'success');
+            } else {
+                showNotification(`You got ${score} out of ${total} correct. Keep practicing!`, 'info');
+            }
+        }
+    </script>
+</body>
+</html>

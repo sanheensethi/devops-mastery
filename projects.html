@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hands-on DevOps projects to build your portfolio. Real-world projects from beginner to advanced.">
+    <title>Projects - DevOps Mastery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/roadmap.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">D</div>
+                <span>DevOps Mastery</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="roadmap.html" class="nav-link">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="assignments.html" class="nav-link">Assignments</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="resources.html" class="nav-link">Resources</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-secondary btn-sm">Contact</a>
+                <a href="pricing.html" class="btn btn-primary btn-sm">Get Started</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span>&#9776;</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="page-header-content">
+                <span class="section-tag">Hands-on Learning</span>
+                <h1 class="page-title">DevOps <span class="highlight">Projects</span></h1>
+                <p class="page-subtitle">
+                    Build real-world projects that showcase your skills. From beginner-friendly to advanced enterprise solutions.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <span class="filter-label">Difficulty:</span>
+                    <button class="filter-btn active" data-filter="all">All Levels</button>
+                    <button class="filter-btn" data-filter="beginner">Beginner</button>
+                    <button class="filter-btn" data-filter="intermediate">Intermediate</button>
+                    <button class="filter-btn" data-filter="advanced">Advanced</button>
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">Category:</span>
+                    <select class="filter-select" id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="cicd">CI/CD</option>
+                        <option value="containerization">Containerization</option>
+                        <option value="kubernetes">Kubernetes</option>
+                        <option value="monitoring">Monitoring</option>
+                        <option value="iac">Infrastructure as Code</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-level="beginner" data-category="cicd">
+                    <div class="project-image">
+                        <span>&#128640;</span>
+                        <span class="project-level beginner">Beginner</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Static Website CI/CD</h3>
+                        <p class="project-description">
+                            Build your first CI/CD pipeline to automatically deploy a static website to GitHub Pages whenever you push code.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">GitHub Actions</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">Git</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 2-3 hours</span>
+                            <span class="project-status free">Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-level="beginner" data-category="containerization">
+                    <div class="project-image">
+                        <span>&#128230;</span>
+                        <span class="project-level beginner">Beginner</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Dockerize a Node.js App</h3>
+                        <p class="project-description">
+                            Create your first Docker container for a Node.js application with multi-stage builds and optimization.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Dockerfile</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 3-4 hours</span>
+                            <span class="project-status free">Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-level="beginner" data-category="iac">
+                    <div class="project-image">
+                        <span>&#9729;</span>
+                        <span class="project-level beginner">Beginner</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">AWS EC2 with Terraform</h3>
+                        <p class="project-description">
+                            Provision your first cloud infrastructure using Terraform. Launch an EC2 instance with proper networking.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Terraform</span>
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">EC2</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 3-4 hours</span>
+                            <span class="project-status free">Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-level="intermediate" data-category="containerization">
+                    <div class="project-image">
+                        <span>&#127760;</span>
+                        <span class="project-level intermediate">Intermediate</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Multi-Container App with Compose</h3>
+                        <p class="project-description">
+                            Deploy a full-stack application with frontend, backend, and database using Docker Compose orchestration.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Docker Compose</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 5-6 hours</span>
+                            <span class="project-status premium">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-level="intermediate" data-category="cicd">
+                    <div class="project-image">
+                        <span>&#128736;</span>
+                        <span class="project-level intermediate">Intermediate</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Jenkins Pipeline for Microservices</h3>
+                        <p class="project-description">
+                            Create a complete Jenkins pipeline with build, test, and deploy stages for a microservices application.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Jenkins</span>
+                            <span class="tech-tag">Jenkinsfile</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">AWS</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 6-8 hours</span>
+                            <span class="project-status premium">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-level="intermediate" data-category="monitoring">
+                    <div class="project-image">
+                        <span>&#128200;</span>
+                        <span class="project-level intermediate">Intermediate</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Monitoring Stack Setup</h3>
+                        <p class="project-description">
+                            Set up a complete monitoring solution with Prometheus, Grafana, and alerting for your applications.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Prometheus</span>
+                            <span class="tech-tag">Grafana</span>
+                            <span class="tech-tag">Alertmanager</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 5-6 hours</span>
+                            <span class="project-status premium">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="project-card" data-level="intermediate" data-category="kubernetes">
+                    <div class="project-image">
+                        <span>&#9784;</span>
+                        <span class="project-level intermediate">Intermediate</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Kubernetes Local Cluster</h3>
+                        <p class="project-description">
+                            Deploy applications to a local Kubernetes cluster using Minikube. Learn pods, services, and deployments.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Kubernetes</span>
+                            <span class="tech-tag">Minikube</span>
+                            <span class="tech-tag">kubectl</span>
+                            <span class="tech-tag">YAML</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 6-8 hours</span>
+                            <span class="project-status premium">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="project-card" data-level="intermediate" data-category="iac">
+                    <div class="project-image">
+                        <span>&#127959;</span>
+                        <span class="project-level intermediate">Intermediate</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Three-Tier Architecture</h3>
+                        <p class="project-description">
+                            Build a production-ready three-tier architecture on AWS with Terraform including VPC, ALB, and RDS.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Terraform</span>
+                            <span class="tech-tag">AWS VPC</span>
+                            <span class="tech-tag">ALB</span>
+                            <span class="tech-tag">RDS</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 8-10 hours</span>
+                            <span class="project-status premium">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 9 -->
+                <div class="project-card" data-level="advanced" data-category="kubernetes">
+                    <div class="project-image">
+                        <span>&#128679;</span>
+                        <span class="project-level advanced">Advanced</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Production K8s Cluster on EKS</h3>
+                        <p class="project-description">
+                            Deploy a production-grade Kubernetes cluster on AWS EKS with auto-scaling, monitoring, and GitOps.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">AWS EKS</span>
+                            <span class="tech-tag">Terraform</span>
+                            <span class="tech-tag">Helm</span>
+                            <span class="tech-tag">ArgoCD</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 12-15 hours</span>
+                            <span class="project-status premium">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 10 -->
+                <div class="project-card" data-level="advanced" data-category="cicd">
+                    <div class="project-image">
+                        <span>&#128257;</span>
+                        <span class="project-level advanced">Advanced</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">GitOps with ArgoCD</h3>
+                        <p class="project-description">
+                            Implement GitOps workflow with ArgoCD for automated Kubernetes deployments from Git repositories.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">ArgoCD</span>
+                            <span class="tech-tag">Kubernetes</span>
+                            <span class="tech-tag">Helm</span>
+                            <span class="tech-tag">Kustomize</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 8-10 hours</span>
+                            <span class="project-status premium">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 11 -->
+                <div class="project-card" data-level="advanced" data-category="monitoring">
+                    <div class="project-image">
+                        <span>&#128269;</span>
+                        <span class="project-level advanced">Advanced</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Full Observability Stack</h3>
+                        <p class="project-description">
+                            Implement complete observability with metrics, logging, and tracing using Prometheus, Loki, and Jaeger.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Prometheus</span>
+                            <span class="tech-tag">Loki</span>
+                            <span class="tech-tag">Jaeger</span>
+                            <span class="tech-tag">Grafana</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 10-12 hours</span>
+                            <span class="project-status premium">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 12 -->
+                <div class="project-card" data-level="advanced" data-category="kubernetes">
+                    <div class="project-image">
+                        <span>&#128279;</span>
+                        <span class="project-level advanced">Advanced</span>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Service Mesh with Istio</h3>
+                        <p class="project-description">
+                            Implement Istio service mesh for microservices with traffic management, security, and observability.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Istio</span>
+                            <span class="tech-tag">Kubernetes</span>
+                            <span class="tech-tag">Kiali</span>
+                            <span class="tech-tag">Envoy</span>
+                        </div>
+                        <div class="project-meta">
+                            <span>&#9201; 12-15 hours</span>
+                            <span class="project-status premium">Premium</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="text-center" style="max-width: 700px; margin: 0 auto;">
+                <h2 class="section-title">Ready to Start Building?</h2>
+                <p class="section-subtitle mb-3">
+                    Get access to all projects with detailed guides, starter code, and solutions.
+                </p>
+                <div class="hero-actions">
+                    <a href="pricing.html" class="btn btn-primary btn-lg">Get Premium Access</a>
+                    <a href="roadmap.html" class="btn btn-secondary btn-lg">View Roadmap</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon" style="width: 32px; height: 32px; font-size: 1rem;">D</div>
+                        <span>DevOps Mastery</span>
+                    </div>
+                    <p class="footer-description">
+                        Your complete guide to becoming a DevOps engineer. Self-paced learning with hands-on projects and expert guidance.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Twitter">&#120143;</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-link" aria-label="GitHub">&#128187;</a>
+                        <a href="#" class="social-link" aria-label="YouTube">&#9654;</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="roadmap.html">Roadmap</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="assignments.html">Assignments</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DevOps Mastery. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
+</body>
+</html>

@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Practice DevOps with hands-on assignments. Reinforce your learning with practical exercises.">
+    <title>Assignments - DevOps Mastery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/roadmap.css">
+    <link rel="stylesheet" href="css/assignments.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">D</div>
+                <span>DevOps Mastery</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="roadmap.html" class="nav-link">Roadmap</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="assignments.html" class="nav-link active">Assignments</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="resources.html" class="nav-link">Resources</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="contact.html" class="btn btn-secondary btn-sm">Contact</a>
+                <a href="pricing.html" class="btn btn-primary btn-sm">Get Started</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span>&#9776;</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="page-header-content">
+                <span class="section-tag">Practice Makes Perfect</span>
+                <h1 class="page-title">DevOps <span class="highlight">Assignments</span></h1>
+                <p class="page-subtitle">
+                    Reinforce your learning with practical exercises. Each assignment is designed to test and strengthen your DevOps skills.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assignment Stats -->
+    <section class="section">
+        <div class="container">
+            <div class="assignment-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">&#128221;</div>
+                    <div class="stat-info">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">Total Assignments</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">&#10003;</div>
+                    <div class="stat-info">
+                        <span class="stat-number">0</span>
+                        <span class="stat-label">Completed</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">&#9654;</div>
+                    <div class="stat-info">
+                        <span class="stat-number">1</span>
+                        <span class="stat-label">In Progress</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">&#127942;</div>
+                    <div class="stat-info">
+                        <span class="stat-number">0</span>
+                        <span class="stat-label">Points Earned</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assignments by Module -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <!-- Module 1: Linux -->
+            <div class="assignment-module">
+                <div class="module-header" onclick="toggleModule(this)">
+                    <div class="module-info">
+                        <span class="module-icon">&#128421;</span>
+                        <div>
+                            <h3 class="module-name">Linux Fundamentals</h3>
+                            <p class="module-progress">0 of 8 completed</p>
+                        </div>
+                    </div>
+                    <div class="module-chevron">&#9662;</div>
+                </div>
+                <div class="module-assignments">
+                    <div class="assignment-item">
+                        <div class="assignment-status">
+                            <span class="status-badge pending">Pending</span>
+                        </div>
+                        <div class="assignment-content">
+                            <h4 class="assignment-title">Navigate the File System</h4>
+                            <p class="assignment-desc">Practice using cd, ls, pwd, and other navigation commands to explore the Linux file system.</p>
+                            <div class="assignment-meta">
+                                <span class="difficulty easy">Easy</span>
+                                <span class="points">10 pts</span>
+                                <span class="time">~15 min</span>
+                            </div>
+                        </div>
+                        <div class="assignment-action">
+                            <button class="btn btn-sm btn-primary">Start</button>
+                        </div>
+                    </div>
+                    <div class="assignment-item">
+                        <div class="assignment-status">
+                            <span class="status-badge pending">Pending</span>
+                        </div>
+                        <div class="assignment-content">
+                            <h4 class="assignment-title">File Permissions Challenge</h4>
+                            <p class="assignment-desc">Set up correct file permissions using chmod and chown for a multi-user scenario.</p>
+                            <div class="assignment-meta">
+                                <span class="difficulty medium">Medium</span>
+                                <span class="points">20 pts</span>
+                                <span class="time">~30 min</span>
+                            </div>
+                        </div>
+                        <div class="assignment-action">
+                            <button class="btn btn-sm btn-outline">Start</button>
+                        </div>
+                    </div>
+                    <div class="assignment-item">
+                        <div class="assignment-status">
+                            <span class="status-badge pending">Pending</span>
+                        </div>
+                        <div class="assignment-content">
+                            <h4 class="assignment-title">Process Management</h4>
+                            <p class="assignment-desc">Monitor and manage processes using ps, top, kill, and background job control.</p>
+                            <div class="assignment-meta">
+                                <span class="difficulty medium">Medium</span>
+                                <span class="points">20 pts</span>
+                                <span class="time">~25 min</span>
+                            </div>
+                        </div>
+                        <div class="assignment-action">
+                            <button class="btn btn-sm btn-outline">Start</button>
+                        </div>
+                    </div>
+                    <div class="assignment-item">
+                        <div class="assignment-status">
+                            <span class="status-badge pending">Pending</span>
+                        </div>
+                        <div class="assignment-content">
+                            <h4 class="assignment-title">Package Management</h4>
+                            <p class="assignment-desc">Install, update, and remove packages using apt/yum package managers.</p>
+                            <div class="assignment-meta">
+                                <span class="difficulty easy">Easy</span>
+                                <span class="points">15 pts</span>
+                                <span class="time">~20 min</span>
+                            </div>
+                        </div>
+                        <div class="assignment-action">
+                            <button class="btn btn-sm btn-outline">Start</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 2: Networking -->
+            <div class="assignment-module">
+                <div class="module-header" onclick="toggleModule(this)">
+                    <div class="module-info">
+                        <span class="module-icon">&#127760;</span>
+                        <div>
+                            <h3 class="module-name">Networking Basics</h3>
+                            <p class="module-progress">0 of 6 completed</p>
+                        </div>
+                    </div>
+                    <div class="module-chevron">&#9662;</div>
+                </div>
+                <div class="module-assignments collapsed">
+                    <div class="assignment-item">
+                        <div class="assignment-status">
+                            <span class="status-badge locked">&#128274; Locked</span>
+                        </div>
+                        <div class="assignment-content">
+                            <h4 class="assignment-title">DNS Configuration</h4>
+                            <p class="assignment-desc">Configure DNS resolution and understand how domain names are resolved.</p>
+                            <div class="assignment-meta">
+                                <span class="difficulty medium">Medium</span>
+                                <span class="points">20 pts</span>
+                                <span class="time">~30 min</span>
+                            </div>
+                        </div>
+                        <div class="assignment-action">
+                            <span class="lock-msg">Complete Linux module first</span>
+                        </div>
+                    </div>
+                    <div class="assignment-item">
+                        <div class="assignment-status">
+                            <span class="status-badge locked">&#128274; Locked</span>
+                        </div>
+                        <div class="assignment-content">
+                            <h4 class="assignment-title">Firewall Rules Setup</h4>
+                            <p class="assignment-desc">Configure iptables/ufw rules to secure a Linux server.</p>
+                            <div class="assignment-meta">
+                                <span class="difficulty hard">Hard</span>
+                                <span class="points">30 pts</span>
+                                <span class="time">~45 min</span>
+                            </div>
+                        </div>
+                        <div class="assignment-action">
+                            <span class="lock-msg">Complete Linux module first</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 3: Docker -->
+            <div class="assignment-module">
+                <div class="module-header" onclick="toggleModule(this)">
+                    <div class="module-info">
+                        <span class="module-icon">&#128230;</span>
+                        <div>
+                            <h3 class="module-name">Docker Fundamentals</h3>
+                            <p class="module-progress">0 of 10 completed</p>
+                        </div>
+                    </div>
+                    <div class="module-chevron">&#9662;</div>
+                </div>
+                <div class="module-assignments collapsed">
+                    <div class="assignment-item">
+                        <div class="assignment-status">
+                            <span class="status-badge locked">&#128274; Locked</span>
+                        </div>
+                        <div class="assignment-content">
+                            <h4 class="assignment-title">Your First Container</h4>
+                            <p class="assignment-desc">Run your first Docker container and understand basic container operations.</p>
+                            <div class="assignment-meta">
+                                <span class="difficulty easy">Easy</span>
+                                <span class="points">10 pts</span>
+                                <span class="time">~15 min</span>
+                            </div>
+                        </div>
+                        <div class="assignment-action">
+                            <span class="lock-msg">Complete prerequisites</span>
+                        </div>
+                    </div>
+                    <div class="assignment-item">
+                        <div class="assignment-status">
+                            <span class="status-badge locked">&#128274; Locked</span>
+                        </div>
+                        <div class="assignment-content">
+                            <h4 class="assignment-title">Build a Custom Image</h4>
+                            <p class="assignment-desc">Create a Dockerfile and build a custom container image for a web application.</p>
+                            <div class="assignment-meta">
+                                <span class="difficulty medium">Medium</span>
+                                <span class="points">25 pts</span>
+                                <span class="time">~40 min</span>
+                            </div>
+                        </div>
+                        <div class="assignment-action">
+                            <span class="lock-msg">Complete prerequisites</span>
+                        </div>
+                    </div>
+                    <div class="assignment-item">
+                        <div class="assignment-status">
+                            <span class="status-badge locked">&#128274; Locked</span>
+                        </div>
+                        <div class="assignment-content">
+                            <h4 class="assignment-title">Multi-Stage Build</h4>
+                            <p class="assignment-desc">Optimize Docker images using multi-stage builds to reduce image size.</p>
+                            <div class="assignment-meta">
+                                <span class="difficulty hard">Hard</span>
+                                <span class="points">35 pts</span>
+                                <span class="time">~50 min</span>
+                            </div>
+                        </div>
+                        <div class="assignment-action">
+                            <span class="lock-msg">Complete prerequisites</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 4: CI/CD -->
+            <div class="assignment-module">
+                <div class="module-header" onclick="toggleModule(this)">
+                    <div class="module-info">
+                        <span class="module-icon">&#128257;</span>
+                        <div>
+                            <h3 class="module-name">CI/CD Pipelines</h3>
+                            <p class="module-progress">0 of 8 completed</p>
+                        </div>
+                    </div>
+                    <div class="module-chevron">&#9662;</div>
+                </div>
+                <div class="module-assignments collapsed">
+                    <div class="assignment-item">
+                        <div class="assignment-status">
+                            <span class="status-badge locked">&#128274; Locked</span>
+                        </div>
+                        <div class="assignment-content">
+                            <h4 class="assignment-title">GitHub Actions Basics</h4>
+                            <p class="assignment-desc">Create your first GitHub Actions workflow for automated testing.</p>
+                            <div class="assignment-meta">
+                                <span class="difficulty easy">Easy</span>
+                                <span class="points">15 pts</span>
+                                <span class="time">~25 min</span>
+                            </div>
+                        </div>
+                        <div class="assignment-action">
+                            <span class="lock-msg">Complete prerequisites</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 5: Kubernetes -->
+            <div class="assignment-module">
+                <div class="module-header" onclick="toggleModule(this)">
+                    <div class="module-info">
+                        <span class="module-icon">&#9784;</span>
+                        <div>
+                            <h3 class="module-name">Kubernetes</h3>
+                            <p class="module-progress">0 of 12 completed</p>
+                        </div>
+                    </div>
+                    <div class="module-chevron">&#9662;</div>
+                </div>
+                <div class="module-assignments collapsed">
+                    <div class="assignment-item">
+                        <div class="assignment-status">
+                            <span class="status-badge locked">&#128274; Locked</span>
+                        </div>
+                        <div class="assignment-content">
+                            <h4 class="assignment-title">Deploy Your First Pod</h4>
+                            <p class="assignment-desc">Create and manage Kubernetes pods using kubectl commands.</p>
+                            <div class="assignment-meta">
+                                <span class="difficulty medium">Medium</span>
+                                <span class="points">20 pts</span>
+                                <span class="time">~30 min</span>
+                            </div>
+                        </div>
+                        <div class="assignment-action">
+                            <span class="lock-msg">Complete prerequisites</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="text-center" style="max-width: 700px; margin: 0 auto;">
+                <h2 class="section-title">Unlock All Assignments</h2>
+                <p class="section-subtitle mb-3">
+                    Get premium access to all 100+ assignments with detailed solutions and expert feedback.
+                </p>
+                <div class="hero-actions">
+                    <a href="pricing.html" class="btn btn-primary btn-lg">Get Premium Access</a>
+                    <a href="roadmap.html" class="btn btn-secondary btn-lg">View Roadmap</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon" style="width: 32px; height: 32px; font-size: 1rem;">D</div>
+                        <span>DevOps Mastery</span>
+                    </div>
+                    <p class="footer-description">
+                        Your complete guide to becoming a DevOps engineer. Self-paced learning with hands-on projects and expert guidance.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Twitter">&#120143;</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-link" aria-label="GitHub">&#128187;</a>
+                        <a href="#" class="social-link" aria-label="YouTube">&#9654;</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Platform</h4>
+                    <ul class="footer-links">
+                        <li><a href="roadmap.html">Roadmap</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="assignments.html">Assignments</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DevOps Mastery. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/assignments.js"></script>
+</body>
+</html>
